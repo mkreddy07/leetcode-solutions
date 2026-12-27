@@ -9,16 +9,16 @@
  * }
  */
 class Solution {
-    public ListNode deleteDuplicates(ListNode head) {   
-
+    public ListNode deleteDuplicates(ListNode head) {
         if(head == null)
-            return null;
-
+        {
+            return head;
+        }
+        ListNode temp = head;
         ListNode p1 = head;
-
         while(p1.next!=null)
         {
-            if(p1.val==p1.next.val)
+            if(p1.val == p1.next.val)
             {
                 p1.next = p1.next.next;
             }
@@ -27,8 +27,6 @@ class Solution {
                 p1 = p1.next;
             }
         }
-
-        return head;
-        
+        return temp;
     }
 }
