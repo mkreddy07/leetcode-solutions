@@ -5,14 +5,11 @@ class Solution {
 
         while(left<right)
         {
-            int sum = numbers[left]+numbers[right];
-
-            if(sum == target)
+            if(numbers[left]+numbers[right]==target)
             {
                 return new int[]{left+1, right+1};
             }
-
-            else if(target<sum)
+            else if(numbers[left]+numbers[right]>target)
             {
                 right--;
             }
@@ -20,8 +17,8 @@ class Solution {
             {
                 left++;
             }
-            
         }
-        return new int[]{-1,-1};
+
+        return new int[]{-1, -1};
     }
 }
